@@ -1,15 +1,15 @@
-# 🤖 TalentMatch AI — ATS Resume Screening System
+# TalentMatch AI ATS Resume Screening System
 
 An intelligent AI-powered recruitment system that screens and ranks resumes using NLP and Machine Learning.
 
-## 🎯 What This Project Does
+## What This Project Does
 
-- Cleans and preprocesses resume text using NLP
-- Extracts technical skills from resumes automatically
-- Calculates how well a resume matches a job description (Cosine Similarity)
-- Ranks all candidates by their ATS score
+1. Cleans and preprocesses resume text using NLP
+2. Extracts technical skills from resumes automatically
+3. Calculates how well a resume matches a job description (Cosine Similarity)
+4. Ranks all candidates by their ATS score
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 TalentMatch-AI/
@@ -25,14 +25,14 @@ TalentMatch-AI/
 └── requirements.txt                        ← libraries list
 ```
 
-## 🚀 How to Run
+## How to Run
 
 1. Open Anaconda Navigator → activate **TalentMatch** environment
 2. Launch **Jupyter Notebook**
 3. Navigate to `notebooks/TalentMatch_AI_Complete.ipynb`
 4. Run cells one by one (Shift + Enter)
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Library | Purpose |
 |---------|---------|
@@ -42,12 +42,12 @@ TalentMatch-AI/
 | nltk | Stopwords, lemmatization |
 | scikit-learn | TF-IDF, Cosine Similarity |
 
-## 📊 Dataset
+## Dataset
 
 - **6000 resumes** with job descriptions
 - Columns: resume text, skills, experience, education, job role, final score, shortlisted
 
-## 👨‍💻 Skills Demonstrated
+## Skills Demonstrated
 
 Natural Language Processing, TF-IDF Vectorization, Cosine Similarity,
 Feature Engineering, Candidate Ranking, Data Visualization, Python
