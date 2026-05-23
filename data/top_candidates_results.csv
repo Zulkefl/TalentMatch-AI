@@ -1,0 +1,11 @@
+Rank,Resume ID,Job Role,Experience (yr),Education,ATS Score,Skill Match,Shortlisted
+1,R3828,Backend Developer,4,Bachelors,0.414,66.7%,NO
+2,R3679,Data Analyst,1,Bachelors,0.409,41.7%,NO
+3,R3603,Data Scientist,9,Bachelors,0.401,50.0%,NO
+4,R5226,Data Scientist,10,Bachelors,0.394,58.3%,YES ✅
+5,R5837,Frontend Developer,0,Masters,0.372,58.3%,NO
+6,R5655,Backend Developer,2,PhD,0.363,50.0%,NO
+7,R3868,Data Scientist,7,Bachelors,0.353,41.7%,YES ✅
+8,R5323,Backend Developer,0,Masters,0.342,41.7%,YES ✅
+9,R5096,Frontend Developer,7,PhD,0.327,50.0%,YES ✅
+10,R4742,Backend Developer,6,PhD,0.32,33.3%,NO
